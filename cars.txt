@@ -1,0 +1,6 @@
+Power: 2.5
+Model: lol
+Mark: lel
+VIN: test
+Color: blue
+------------------------
